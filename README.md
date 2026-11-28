@@ -71,7 +71,6 @@
 | Layer | Stack |
 |---|---|
 | **Frontend** | React · Vite · TypeScript |
-| **Backend** | Java · Spring Boot · REST API |
 | **Messaging** | Apache Kafka · NATS |
 | **Database** | PostgreSQL |
 | **DevOps** | Docker · GitHub Actions · PM2 |
