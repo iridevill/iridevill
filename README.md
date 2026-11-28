@@ -1,35 +1,25 @@
 <div align="center">
-<!-- <!---->-->
-<!---->
-<h1 align="center">Hey, I'm iridevill 👋</h1>
-<h6>Full-Stack Developer</h6>
-</div> 
+  <h1>Hey, I'm iridevill 👋</h1>
+  <h3>Web Developer · React & E-commerce</h3>
+</div>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/your-handle/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Gabriele%20Grandinetti-0077B5?style=for-the-badge&logo=data:image/svg%2Bxml%3Bbase64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAyMCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyNCwtNzMxOSkiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNDQsNzMzOSBMMTQwLDczMzkgTDE0MCw3MzMyLjAwMSBDMTQwLDczMzAuMDgxIDEzOS4xNTMsNzMyOS4wMSAxMzcuNjM0LDczMjkuMDEgQzEzNS45ODEsNzMyOS4wMSAxMzUsNzMzMC4xMjYgMTM1LDczMzIuMDAxIEwxMzUsNzMzOSBMMTMxLDczMzkgTDEzMSw3MzI2IEwxMzUsNzMyNiBMMTM1LDczMjcuNDYyIEMxMzUsNzMyNy40NjIgMTM2LjI1NSw3MzI1LjI2IDEzOS4wODMsNzMyNS4yNiBDMTQxLjkxMiw3MzI1LjI2IDE0NCw3MzI2Ljk4NiAxNDQsNzMzMC41NTggTDE0NCw3MzM5IEwxNDQsNzMzOSBaIE0xMjYuNDQyLDczMjMuOTIxIEMxMjUuMDkzLDczMjMuOTIxIDEyNCw3MzIyLjgxOSAxMjQsNzMyMS40NiBDMTI0LDczMjAuMTAyIDEyNS4wOTMsNzMxOSAxMjYuNDQyLDczMTkgQzEyNy43OSw3MzE5IDEyOC44ODMsNzMyMC4xMDIgMTI4Ljg4Myw3MzIxLjQ2IEMxMjguODg0LDczMjIuODE5IDEyNy43OSw3MzIzLjkyMSAxMjYuNDQyLDczMjMuOTIxIEwxMjYuNDQyLDczMjMuOTIxIFogTTEyNCw3MzM5IEwxMjksNzMzOSBMMTI5LDczMjYgTDEyNCw3MzI2IEwxMjQsNzMzOSBaIi8+PC9nPjwvc3ZnPg=="/>
-</a>
-
-  <a href="https://github.com/iridevill" target="_blank">
-    <img src="https://img.shields.io/badge/website-gabrielegrandinetti.dev-F7DF1E?style=for-the-badge&logo=devbox&logoColor=%23ffffff"/>
+  <a href="https://www.linkedin.com/in/iridevill/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-iridevill-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-
-  <a href="mailto:you@example.com" target="_blank">
-    <img src="https://img.shields.io/badge/email-gabriele.grandinetti%40hotmail.com-0078D4?style=for-the-badge&logo=mailgun&logoColor=%23ffffff"/>
+  <a href="mailto:ir1.d.e.v.e.l.l@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-ir1.d.e.v.e.l.l%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 ## 🧑‍💻 About Me
 
-<em>✏️ A sentence about you and what you do.</em>
-<em>✏️ A sentence about you and what you do.</em>
+I'm a web developer focused on building React-based e-commerce applications with modern frontend tools.
+I enjoy both starting projects from scratch and auditing or improving existing codebases.
 
-<em>✏️ A sentence about you and what you do.</em>
-
-- 🏙️ <em>✏️ A sentence about you and what you do.</em>
-- 🔭 <em>✏️ A sentence about you and what you do.</em>
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-- 🌐 <em>✏️ A sentence about you and what you do.</em>
+- 🛒 Building online stores and business websites
+- 🔧 Auditing, refactoring and optimizing existing projects
+- 🌐 Working comfortably in both Persian and English
 
 ## 🛠️ Tech Stack
 
@@ -40,66 +30,20 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
-
-### Database
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-### DevOps & Tooling
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![NATS](https://img.shields.io/badge/NATS-199bfc?style=flat-square&logo=natsdotio&logoColor=white)
-
-### Code Quality & Security
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
-![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?style=flat-square&logo=sonarcloud&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-![Semgrep](https://img.shields.io/badge/Semgrep-1A1A1A?style=flat-square&logo=semgrep&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
-
-## 🚀 Featured Project — PagaTu
-
-> <em>✏️ What you built and why it matters.</em>
-
-| Layer | Stack |
-|---|---|
-| **Frontend** | React · Vite · TypeScript |
-| **Messaging** | Apache Kafka · NATS |
-| **Database** | PostgreSQL |
-| **DevOps** | Docker · GitHub Actions · PM2 |
-
-<p>
-  <a href="https://github.com/iridevill?tab=repositories">
-    <img src="https://img.shields.io/badge/Backend%20Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-<br></br>
-  <a href="https://github.com/iridevill?tab=repositories">
-    <img src="https://img.shields.io/badge/Frontend%20Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+### Other
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ## 📊 GitHub Stats
 
 <div align="center">
- 
-<img src="https://streak-stats.demolab.com/?user=iridevill&theme=dark&hide_border=true" height="160"/>
-  
-![](https://github-readme-stats.shion.dev/api?username=iridevill&theme=dark&hide_border=true&include_all_commits=false&count_private=true)
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=iridevill&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+<img src="https://streak-stats.demolab.com/?user=iridevill&theme=dark&hide_border=true" height="160" alt="GitHub streak"/>
 
-<img src="https://img.shields.io/github/followers/iridevill?label=Followers&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=iridevill&theme=dark&hide_border=true&layout=compact)
 
-<img src="https://img.shields.io/github/stars/iridevill?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
+<img src="https://img.shields.io/github/followers/iridevill?label=Followers&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117" alt="Followers"/>
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/iridevill&label=Profile%20Views&query=$.public_repos&style=for-the-badge&color=1a1b27&labelColor=0D1117&logo=github"/>
 </div>
-
-<p align="center"><sub>iridevill </sub></p>
